@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漫画_原创国漫与漫画阅读推荐_漫画创作平台</title>
+<meta name="description" content="墨境漫画是专注原创漫画阅读与创作的平台，提供漫画在线阅读、国漫连载更新、分镜技法解析与创作者社区，发现好漫画从这里开始。">
+<meta name="keywords" content="漫画,国漫,在线漫画,漫画阅读,漫画创作,分镜,水墨漫画">
+<meta property="og:title" content="漫画_原创国漫与漫画阅读推荐_漫画创作平台">
+<meta property="og:description" content="墨境漫画：原创漫画在线阅读、连载更新、分镜技法与创作者社区，为漫画爱好者提供稳定的阅读与交流空间。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.mojing-comic.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "墨境漫画",
+      "url": "https://www.mojing-comic.example/",
+      "description": "专注原创漫画阅读与创作的国漫平台，提供在线漫画连载、分镜技法与创作者社区。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.mojing-comic.example/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "墨境漫画",
+      "url": "https://www.mojing-comic.example/",
+      "logo": "https://www.mojing-comic.example/logo.png",
+      "description": "原创漫画连载与阅读平台，服务漫画读者与漫画创作者。",
+      "foundingDate": "2019-05-18",
+      "areaServed": "CN"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "漫画阅读需要付费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "墨境漫画的基础漫画阅读内容全部免费开放，每周固定更新连载章节；创作者扶持计划与画集周边为自愿参与项目。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "新人漫画创作者如何投稿？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可直接通过页面投稿入口提交作品简介、页数与样张，编辑团队在五个工作日内给出分镜与叙事方面的修改建议。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "漫画连载多久更新一次？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "热门漫画保持每周双更节奏，部分长篇作品按每两周一次更新，站内会提前发布漫画更新日历。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#1b2a41;
+  --ink-2:#31405c;
+  --brand:#2f6f6a;
+  --brand-2:#3f8f86;
+  --brand-3:#cfe6e2;
+  --accent:#e2703a;
+  --accent-soft:#f7dfd0;
+  --bg:#f4f6f9;
+  --surface:#ffffff;
+  --muted:#5e6b7d;
+  --line:#dfe5ec;
+  --shadow:0 6px 24px rgba(27,42,65,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-3);color:var(--ink)}
+
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;color:var(--ink)}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand) 60%,var(--ink));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--surface);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-3);color:var(--ink);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  width:12rem;padding:.5rem .75rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;background:var(--surface);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2)}
+.btn{
+  border:0;border-radius:10px;padding:.55rem 1rem;font-size:.92rem;font-weight:600;
+  cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+  font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--ink)}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:#c85c2b}
+.btn-ghost{background:var(--surface);border:1px solid var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf3f2 0%,#f4f6f9 45%,#fdf1e9 100%);
+  padding:3.6rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-6vw;top:-8vh;width:38vw;height:38vw;
+  background:radial-gradient(circle at 40% 40%,rgba(63,143,134,.22),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#8a3f13;
+  font-size:.8rem;font-weight:700;letter-spacing:.12em;padding:.28rem .7rem;border-radius:999px;
+}
+h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.28;margin:.8rem 0 1rem;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.05rem;color:var(--muted);max-width:34rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+.hero-stats li{display:flex;flex-direction:column}
+.hero-stats strong{font-size:1.5rem;color:var(--ink)}
+.hero-stats span{font-size:.85rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;
+  transform:rotate(-1.4deg);
+}
+.hero-visual .badge{
+  position:absolute;bottom:-1rem;left:-.6rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:600;
+  display:flex;align-items:center;gap:.5rem;
+}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.78)}}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.4rem 0 .6rem}
+.section-head p{color:var(--muted);margin:0}
+.kicker{font-size:.78rem;font-weight:700;letter-spacing:.18em;color:var(--brand);text-transform:uppercase}
+
+/* filter chips */
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;padding:0;list-style:none}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+
+/* card grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8eef2}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,42,65,.82);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.08rem;margin:.1rem 0 .5rem}
+.card-body p{font-size:.92rem;color:var(--muted);margin:0 0 1rem;flex:1}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:1rem;padding-top:.9rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:var(--surface);border-radius:999px;padding:.32rem .75rem;font-size:.82rem;
+  color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn.liked{background:#fdece3;border-color:var(--accent);color:#b4521f}
+.icon-btn.saved{background:var(--brand-3);border-color:var(--brand-2);color:var(--brand)}
+.empty-note{color:var(--muted);font-size:.95rem;padding:1rem 0}
+
+/* news list */
+.news{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:start}
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.news-list li{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;
+  transition:border-color .2s ease,transform .2s ease;
+}
+.news-list li:hover{border-color:var(--brand-2);transform:translateX(4px)}
+.news-list h3{font-size:1rem;margin:0 0 .3rem}
+.news-list time{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.05em}
+.news-list p{margin:.25rem 0 0;font-size:.9rem;color:var(--muted)}
+.panel{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.panel h3{margin-top:0;font-size:1.1rem}
+.panel ol{padding-left:1.2rem;margin:.6rem 0 0;color:var(--ink-2);font-size:.93rem}
+.panel ol li{margin-bottom:.6rem}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;position:relative;transition:box-shadow .2s ease,transform .2s ease;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:var(--brand-3);line-height:1;
+  display:block;margin-bottom:.6rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split .frame{border-radius:18px;overflow:hidden;border:1px solid #fff;box-shadow:var(--shadow)}
+.split ul{padding-left:1.1rem;color:var(--ink-2);font-size:.95rem}
+.split ul li{margin-bottom:.55rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:52rem}
+details{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:1rem 1.2rem;transition:border-color .2s ease;
+}
+details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.3rem;line-height:1;transition:transform .2s ease}
+details[open] summary::after{content:"−"}
+details p{margin:.7rem 0 0;color:var(--muted);font-size:.93rem}
+
+/* footer */
+.site-footer{background:var(--ink);color:#c9d4e2;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.06em}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#c9d4e2}
+.site-footer a:hover{color:var(--accent)}
+.site-footer .brand-line{font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:.6rem;display:block}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem;max-width:26rem}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#94a3b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:90;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--ink);transform:translateY(-3px)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(27,42,65,.55);display:grid;place-items:center;
+  padding:1.2rem;z-index:100;opacity:0;pointer-events:none;transition:opacity .22s ease;
+}
+.modal.open{opacity:1;pointer-events:auto}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 20px 60px rgba(0,0,0,.25);transform:translateY(12px);transition:transform .22s ease;
+}
+.modal.open .modal-box{transform:translateY(0)}
+.modal-box h3{margin:0 0 .6rem}
+.modal-box p{font-size:.92rem;color:var(--muted);margin:0 0 1rem}
+.modal-box label{display:block;font-size:.88rem;font-weight:600;margin:.7rem 0 .3rem}
+.modal-box input,.modal-box textarea,.modal-box select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#fff;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .news{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:9rem}
+}
+@media (max-width:768px){
+  body{font-size:.96rem}
+  .nav-toggle{display:block}
+  .site-nav{width:100%;max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .site-nav.open{max-height:26rem}
+  .site-nav ul{flex-direction:column;padding:.6rem 0}
+  .site-nav a{padding:.6rem .8rem}
+  .search-box{width:100%;order:3}
+  .search-box input{width:100%;flex:1}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2rem}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="墨境漫画首页">
+      <span class="mark" aria-hidden="true">墨</span>漫画
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot" class="active">热读漫画</a></li>
+        <li><a href="#news">漫画资讯</a></li>
+        <li><a href="#craft">漫画技法</a></li>
+        <li><a href="#flow">连载流程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search">
+      <input type="search" id="searchInput" placeholder="搜索漫画作者或类型" aria-label="搜索漫画">
+      <button class="btn btn-primary" type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">原创漫画 · 持续连载</span>
+        <h1 id="heroTitle">用一格格分镜，讲好属于我们的<em>漫画</em>故事</h1>
+        <p class="lead">墨境漫画自 2019 年起专注原创国漫的孵化与连载，既为读者提供稳定流畅的在线漫画阅读体验，也为漫画创作者提供从分镜打磨到作品上线的完整支持。在这里，每一部漫画都从一条干净的故事线开始。</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#hot">进入漫画书单</a>
+          <button class="btn btn-ghost" id="openSubmit">投稿我的漫画</button>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>1 860+</strong><span>在架连载漫画</span></li>
+          <li><strong>940 万</strong><span>月度漫画阅读人次</span></li>
+          <li><strong>每周双更</strong><span>热门漫画更新节奏</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?auto=format&fit=crop&w=1000&q=70" width="1000" height="640" alt="摊开的漫画分镜草图与画笔，呈现漫画创作的工作台场景" loading="eager">
+        </div>
+        <div class="badge"><span class="dot" aria-hidden="true"></span>本周新增漫画 12 部</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Curated Reading</span>
+        <h2 id="hotTitle">热读漫画书单：按题材挑一部合口味的漫画</h2>
+        <p>下面这份漫画书单按题材分类整理，点击标签即可筛选。每部漫画都标注了连载状态、更新频率与作者，方便你决定是否开始追更。</p>
+      </div>
+
+      <ul class="chips" id="chips" role="group" aria-label="漫画题材筛选">
+        <li><button class="chip" type="button" data-filter="all" aria-pressed="true">全部漫画</button></li>
+        <li><button class="chip" type="button" data-filter="国风" aria-pressed="false">国风奇幻</button></li>
+        <li><button class="chip" type="button" data-filter="都市" aria-pressed="false">都市日常</button></li>
+        <li><button class="chip" type="button" data-filter="科幻" aria-pressed="false">科幻悬念</button></li>
+        <li><button class="chip" type="button" data-filter="成长" aria-pressed="false">青春成长</button></li>
+      </ul>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card" data-cat="国风">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="国风奇幻漫画《山海绘卷》的山峦与云雾场景封面图" loading="lazy">
+            <span class="tag">国风奇幻</span>
+          </div>
+          <div class="card-body">
+            <h3>山海绘卷</h3>
+            <p>以古地图为线索的少年远行记，画面考据了宋代建筑与器物。连载 3 年，长篇漫画叙事节奏稳，适合喜欢慢热铺陈的读者。</p>
+            <div class="card-meta"><span>作者：林砚舟</span><span>·</span><span>每周双更</span><span>·</span><span>已更 216 话</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-base="1284">♥ <span>1284</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button" data-title="山海绘卷">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521123845560-14093637aa7d?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="都市日常漫画《六点半的站台》地铁通勤场景封面图" loading="lazy">
+            <span class="tag">都市日常</span>
+          </div>
+          <div class="card-body">
+            <h3>六点半的站台</h3>
+            <p>把早高峰地铁写成一部群像漫画，四格短篇与长线条并行。读者常说像在看自己的一天，通勤路上读两话刚刚好。</p>
+            <div class="card-meta"><span>作者：苏晤</span><span>·</span><span>每周三更</span><span>·</span><span>已更 89 话</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-base="967">♥ <span>967</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button" data-title="六点半的站台">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科幻">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="科幻悬念漫画《第七观测站》太空与蓝色地球封面图" loading="lazy">
+            <span class="tag">科幻悬念</span>
+          </div>
+          <div class="card-body">
+            <h3>第七观测站</h3>
+            <p>硬核设定的太空悬疑漫画，把物理术语画成可读的视觉语言。每话结尾保留一个未解问题，读漫画的推理快感很强。</p>
+            <div class="card-meta"><span>作者：黎川</span><span>·</span><span>每两周更</span><span>·</span><span>已更 54 话</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-base="1536">♥ <span>1536</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button" data-title="第七观测站">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="成长">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="青春成长漫画《十七岁的调色盘》校园走廊与阳光封面图" loading="lazy">
+            <span class="tag">青春成长</span>
+          </div>
+          <div class="card-body">
+            <h3>十七岁的调色盘</h3>
+            <p>关于美术生集训的半年时间线，用色彩变化对应关系变化。校园漫画里少见地把“画不好”画得真实，成长线的处理很克制。</p>
+            <div class="card-meta"><span>作者：陈小满</span><span>·</span><span>每周双更</span><span>·</span><span>已更 132 话</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-base="1102">♥ <span>1102</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button" data-title="十七岁的调色盘">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="国风">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="国风奇幻漫画《墨线江湖》水墨山石与长廊封面图" loading="lazy">
+            <span class="tag">国风奇幻</span>
+          </div>
+          <div class="card-body">
+            <h3>墨线江湖</h3>
+            <p>全篇以毛笔线条完成，战斗分镜大量留白。这样一部漫画在手机上阅读需要放大细节，站内提供了分图预览模式。</p>
+            <div class="card-meta"><span>作者：祝青</span><span>·</span><span>每周双更</span><span>·</span><span>已更 173 话</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-base="1345">♥ <span>1345</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button" data-title="墨线江湖">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科幻">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="科幻悬念漫画《低轨来信》夜间城市灯光与信号波封面图" loading="lazy">
+            <span class="tag">科幻悬念</span>
+          </div>
+          <div class="card-body">
+            <h3>低轨来信</h3>
+            <p>一部用“信号”串联的短篇集漫画，每话独立又互相呼应。适合碎片时间阅读，也很适合作为漫画入门的第一部作品。</p>
+            <div class="card-meta"><span>作者：郑一苇</span><span>·</span><span>每周更新</span><span>·</span><span>已更 41 话</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-base="842">♥ <span>842</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button" data-title="低轨来信">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配到相关漫画，换个题材或关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle" style="background:#eef3f7">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Comic News</span>
+        <h2 id="newsTitle">漫画资讯：更新、评奖与创作动态</h2>
+        <p>站内每周整理与漫画相关的动态，从单行本发售到读者投票，帮助你把漫画阅读和行业变化连起来看。</p>
+      </div>
+      <div class="news">
+        <ul class="news-list">
+          <li>
+            <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+            <h3>年终漫画更新日历发布，12 月共 47 部作品集中收官</h3>
+            <p>今年的漫画更新日历首次标注了完结预估时间，读者可以在书单页直接查看自己所追漫画的剩余话数，避免突然断更的失落感。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+            <h3>青年漫画创作扶持计划公布第二批入选名单</h3>
+            <p>本次共有 18 组创作者入选，项目覆盖分镜指导、台词打磨与样张评审三个环节，入选作品的漫画样张将在站内专题页公开展出。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-16">2026 年 11 月 16 日</time>
+            <h3>《墨线江湖》单行本第三卷上市，收录未公开的漫画番外</h3>
+            <p>第三卷额外收录六页手绘番外与作者的分镜草稿，草稿部分可以清楚看到一话漫画如何从火柴人草图走到完稿。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-08">2026 年 11 月 8 日</time>
+            <h3>年度读者投票开启，最佳漫画分镜角逐进入最后阶段</h3>
+            <p>投票侧重“单格信息量”与“翻页节奏”两项指标，鼓励读者从漫画语言本身出发评价作品，而非只看画风精细度。</p>
+          </li>
+        </ul>
+        <aside class="panel">
+          <h3>本月漫画阅读趋势</h3>
+          <p style="font-size:.92rem;color:var(--muted);margin:.4rem 0 0">从站内阅读完成率看，题材偏好正在从纯燃系向日常向迁移。</p>
+          <ol>
+            <li><strong>短话漫画更受欢迎：</strong>单话 18—26 页的作品完读率更高，手机端竖屏阅读体验决定了很多人的选择。</li>
+            <li><strong>国风题材稳步上升：</strong>以传统器物、建筑为背景的漫画，讨论区活跃度明显高于均值。</li>
+            <li><strong>追更稳定性被反复提及：</strong>读者更在意固定更新日，而非单次更新页数，这也是我们坚持漫画更新日历的原因。</li>
+            <li><strong>创作者互动带来二次传播：</strong>作者在评论区说明分镜思路的漫画，收藏率平均高出约两成。</li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Comic Craft</span>
+        <h2 id="craftTitle">漫画技法解析：一部漫画是怎样被“画清楚”的</h2>
+        <p>好漫画不等于好画面。下面四步是我们在评审投稿漫画时反复使用的判断顺序，也适合作为漫画新人的自查清单。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>先定信息，再定构图</h3>
+          <p>每一格漫画只承担一个核心信息。动笔前先问自己：读者在这一格里必须看到什么？把答案写成一句话，再决定镜头远近。</p>
+        </article>
+        <article class="step">
+          <h3>用呼吸感控制节奏</h3>
+          <p>漫画的翻页节奏来自留白与密集的交替。连续三格满构图之后，安排一格远景或空镜，读者的注意力才不会被压垮。</p>
+        </article>
+        <article class="step">
+          <h3>台词是分镜的一部分</h3>
+          <p>对话框的位置决定了视线走向。台词长的时候，优先压缩句子，而不是把气泡拉长，否则漫画的阅读动线会被打乱。</p>
+        </article>
+        <article class="step">
+          <h3>用一致性守住角色</h3>
+          <p>角色在漫画的不同章节里，脸型比例、发型走向与服装细节要保持一致。建立一份角色设定页，比每次重画更省时间。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=70" width="900" height="620" alt="创作者在纸上绘制漫画分镜格，桌面摆放蘸水笔与网点纸" loading="lazy">
+        </div>
+        <div>
+          <h3 style="font-size:1.25rem;margin-top:0">从草图到成稿：漫画制作的四个关键环节</h3>
+          <ul>
+            <li><strong>分镜草稿：</strong>用最粗的线确定格子数量与镜头，此阶段只讨论信息与节奏，不纠结线条好坏。</li>
+            <li><strong>线稿定形：</strong>把草稿里的模糊意图画实，人物比例、透视与道具结构都要在这一步解决。</li>
+            <li><strong>网点与灰度：</strong>漫画的层次主要靠网点和灰度建立，前景压深、背景提亮，读者的视线会自然落在该看的地方。</li>
+            <li><strong>文字与校对：</strong>排入台词、拟声词与旁白，再通读一遍，检查阅读顺序是否顺畅、有没有跳格。</li>
+          </ul>
+          <p style="font-size:.93rem;color:var(--muted)">如果你正在准备第一部漫画，建议先完成一个 8 页的完整短篇，而不是直接开始长篇连载。短篇能让你更快发现自己真正的短板。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" aria-labelledby="flowTitle" style="background:#f7f3ef">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Publishing Flow</span>
+        <h2 id="flowTitle">漫画连载流程与创作者支持</h2>
+        <p>墨境漫画不要求作者一次性交齐全部稿件。我们按“样张—试连载—正式连载”的顺序推进，让漫画作品在低成本阶段就能获得真实反馈。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="panel">
+          <h3>投稿阶段：看什么</h3>
+          <p style="font-size:.93rem;color:var(--muted)">编辑团队主要看三件事：故事是否值得连载、分镜是否能读明白、以及作者是否具备持续更新漫画的能力。</p>
+          <ul style="padding-left:1.1rem;font-size:.93rem;color:var(--ink-2)">
+            <li>作品简介控制在 200 字以内，说明主角、冲突与作品的独特之处。</li>
+            <li>样张建议提交 8—12 页，最好包含一次对话场景与一次动作场景。</li>
+            <li>附上简短的创作说明，让我们知道你想通过这部漫画解决什么问题。</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>连载阶段：站内给什么</h3>
+          <p style="font-size:.93rem;color:var(--muted)">正式连载后，作者会得到固定的更新排期与一次完整的首话评估。</p>
+          <ul style="padding-left:1.1rem;font-size:.93rem;color:var(--ink-2)">
+            <li>专属漫画作品页，包含简介、角色设定、更新日历与读者讨论区。</li>
+            <li>每季度一次的数据回顾，覆盖漫画完读率、追更留存与收藏变化。</li>
+            <li>编辑一对一沟通分镜与节奏问题，反馈结果可直接用于下一话修改。</li>
+          </ul>
+        </article>
+      </div>
+      <div style="text-align:center;margin-top:2rem">
+        <button class="btn btn-accent" id="openSubmit2">立即提交漫画投稿</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">漫画阅读与投稿常见问答</h2>
+        <p>关于漫画阅读、更新频率与投稿流程，这里集中回答读者和创作者最常问的问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>漫画阅读需要付费吗？</summary>
+          <p>站内基础漫画阅读内容全部免费开放，每周固定更新连载章节。创作者扶持计划与画集周边属于自愿参与项目，不影响正常阅读漫画。</p>
+        </details>
+        <details>
+          <summary>新人漫画创作者如何投稿？</summary>
+          <p>点击页面上的投稿入口，提交作品简介、页数与样张即可。编辑团队通常在五个工作日内回复，并给出分镜与叙事方面的具体修改建议。</p>
+        </details>
+        <details>
+          <summary>漫画连载多久更新一次？</summary>
+          <p>热门漫画保持每周双更节奏，部分长篇作品按每两周一次更新。站内会提前发布漫画更新日历，作者临时调整排期时也会在作品页说明。</p>
+        </details>
+        <details>
+          <summary>手机上阅读漫画体验如何保证？</summary>
+          <p>漫画页面针对竖屏做了单独排版，支持分图预览与适宽阅读两种模式。图片采用懒加载与渐进渲染，弱网环境下也能连续翻页阅读。</p>
+        </details>
+        <details>
+          <summary>读者的评论和反馈会被作者看到吗？</summary>
+          <p>会。每部漫画的讨论区作者可以直接回复。读者对分镜、节奏、角色设定提出的具体意见，会汇总进每季度的漫画数据回顾中。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="brand-line">漫画 · 墨境</span>
+        <p>墨境漫画是专注原创国漫阅读与创作的平台，提供在线漫画连载、漫画杂志式专题与创作者社区。我们相信，好漫画靠的是一条清晰的故事线和一份长期坚持。</p>
+      </div>
+      <div>
+        <h4>走近漫画</h4>
+        <ul>
+          <li><a href="#news">漫画资讯动态</a></li>
+          <li><a href="#craft">漫画技法解析</a></li>
+          <li><a href="#flow">漫画连载流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>漫画阅读</h4>
+        <ul>
+          <li><a href="#hot">漫画书单推荐</a></li>
+          <li><a href="#faq">漫画阅读问答</a></li>
+          <li><a href="#top">返回页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>创作者</h4>
+        <ul>
+          <li><a href="#flow">投稿漫画入口</a></li>
+          <li><a href="#craft">分镜自查清单</a></li>
+          <li><a href="#faq">连载常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2019—2026 墨境漫画 Mojing Comics。本站漫画内容版权归各创作者所有。</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <h3 id="submitTitle">提交你的漫画投稿</h3>
+    <p>填写以下信息，编辑团队会在五个工作日内回复你的漫画投稿。</p>
+    <label for="cTitle">作品名称</label>
+    <input id="cTitle" type="text" placeholder="例如：夏日未完成的漫画">
+    <label for="cType">题材类型</label>
+    <select id="cType">
+      <option>国风奇幻</option>
+      <option>都市日常</option>
+      <option>科幻悬念</option>
+      <option>青春成长</option>
+    </select>
+    <label for="cDesc">作品简介（200 字以内）</label>
+    <textarea id="cDesc" rows="3" placeholder="主角是谁，核心冲突是什么，这部漫画最想讲清楚什么"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="closeSubmit">取消</button>
+      <button class="btn btn-primary" type="button" id="sendSubmit">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      siteNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 题材筛选 */
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyNote = document.getElementById('emptyNote');
+  function applyFilter(filter){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (filter === 'all' || card.dataset.cat === filter);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyNote.hidden = visible > 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){
+      applyFilter('all');
+      showToast('请输入漫画名称、作者或题材');
+      return;
+    }
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.filter === 'all' ? 'true' : 'false'); });
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(kw) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyNote.hidden = visible > 0;
+    showToast(visible > 0 ? ('找到 ' + visible + ' 部相关漫画') : '没有匹配的漫画，试试其他关键词');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.base, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      if(liked) showToast('已点赞这部漫画');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏，可在书单中查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.icon-btn.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.origin + '/comic/' + encodeURIComponent(btn.dataset.title);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('漫画链接已复制：' + btn.dataset.title);
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址');
+      }
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  function openModal(){ modal.classList.add('open'); document.getElementById('cTitle').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('openSubmit2').addEventListener('click', openModal);
+  document.getElementById('closeSubmit').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var t = document.getElementById('cTitle').value.trim();
+    if(!t){ showToast('请先填写作品名称'); return; }
+    closeModal();
+    showToast('投稿已提交，编辑将尽快回复');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
