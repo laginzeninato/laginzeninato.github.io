@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>模型网官网_模型素材站_手办模型资源</title>
+<meta name="description" content="模型网官网是面向模型友的手办模型交流平台，提供模型资讯、素材下载、开箱评测与模型教程，助力玩家高效选型与制作。">
+<meta name="keywords" content="模型网官网,模型素材,手办模型,模型评测,模型教程">
+<link rel="canonical" href="https://www.moxingwang.example/">
+<style>
+:root{
+  --brand:#2f6fed;
+  --brand-dark:#1e4fb8;
+  --brand-soft:#e8f0ff;
+  --accent:#ff7a45;
+  --ink:#16202e;
+  --ink-2:#4a5a70;
+  --line:#dfe6f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,52,98,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:99}
+.skip:focus{left:0}
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;padding:.42rem .7rem;font-size:1.05rem;cursor:pointer;
+}
+.primary-nav{margin-left:auto}
+.primary-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.primary-nav a{
+  display:block;padding:.42rem .72rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.primary-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.primary-nav a.active{background:var(--brand);color:#fff}
+/* 搜索 */
+.search{position:relative;min-width:190px}
+.search input{
+  width:100%;padding:.45rem .8rem;border:1px solid var(--line);border-radius:999px;
+  background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search input::placeholder{color:#93a3b8}
+.search-tip{
+  position:absolute;left:0;right:0;top:110%;background:#fff;border:1px solid var(--line);
+  border-radius:10px;box-shadow:var(--shadow);padding:.5rem .75rem;font-size:.85rem;color:var(--ink-2);
+  display:none;z-index:20;
+}
+.search-tip.show{display:block}
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 88% -8%,rgba(47,111,237,.18),transparent 62%),
+    radial-gradient(700px 380px at 6% 108%,rgba(255,122,69,.14),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:3.2rem 1rem 2.8rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.55rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.5rem;max-width:46ch}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:10px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(47,111,237,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.75rem;box-shadow:var(--shadow);
+  transform:rotate(-1.2deg);
+}
+.hero-figure img{border-radius:10px;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-2);padding:.55rem .25rem 0}
+/* 统计 */
+.stats{
+  max-width:1180px;margin:0 auto;padding:1.4rem 1rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;
+}
+.stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark);letter-spacing:.5px}
+.stats div span{font-size:.86rem;color:var(--ink-2)}
+/* 通用 section */
+.section{max-width:1180px;margin:0 auto;padding:2.8rem 1rem}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.5rem;flex-wrap:wrap}
+.section-head h2{font-size:clamp(1.3rem,2.6vw,1.72rem);margin:0}
+.section-head p{margin:.35rem 0 0;color:var(--ink-2);font-size:.95rem;max-width:62ch}
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:0 2px 10px rgba(24,52,98,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d8f4}
+.card h3{margin:.1rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .kicker{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:1px}
+/* 图片卡片 */
+.media-card{overflow:hidden;padding:0}
+.media-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .45s}
+.media-card:hover img{transform:scale(1.05)}
+.media-body{padding:1rem 1.1rem 1.15rem}
+.media-body h3{font-size:1.05rem;margin:.1rem 0 .45rem}
+.media-body p{font-size:.92rem;color:var(--ink-2);margin:0}
+.meta{font-size:.8rem;color:#8194ad;margin-top:.6rem;display:block}
+/* 筛选 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.chip{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.hidden{display:none !important}
+/* 互动 */
+.card-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.84rem;color:var(--ink-2);cursor:pointer;transition:.2s;font-weight:600;
+}
+.act:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.act.liked{color:#e0446a;border-color:#f6c2d0;background:#fff5f8}
+.act.saved{color:var(--brand-dark);border-color:#c3d5fb;background:var(--brand-soft)}
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-item h3{margin:0}
+.faq-btn{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-btn:hover{background:#fafcff}
+.faq-btn .plus{color:var(--brand);transition:transform .2s;font-weight:800}
+.faq-btn[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-panel p{margin:.2rem 0 1rem;color:var(--ink-2);font-size:.93rem}
+/* 关于 */
+.about{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);
+}
+.about img{border-radius:12px;aspect-ratio:3/2;object-fit:cover}
+.about h2{margin-top:0}
+.about p{color:var(--ink-2)}
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid #cfe0ff;padding-left:1.3rem}
+.timeline li{position:relative;margin-bottom:1.3rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.63rem;top:.45rem;width:11px;height:11px;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 1px #cfe0ff;
+}
+.timeline strong{display:block;font-size:.98rem}
+.timeline span{font-size:.9rem;color:var(--ink-2)}
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#4b86ff);
+  color:#fff;border-radius:var(--radius);padding:2.2rem 1.6rem;text-align:center;
+  box-shadow:0 14px 30px rgba(30,79,184,.28);
+}
+.cta h2{margin:0 0 .6rem;color:#fff}
+.cta p{color:#e7efff;margin:0 auto 1.4rem;max-width:56ch}
+.cta .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff}
+/* 页脚 */
+.site-footer{background:#14213a;color:#c6d2e6;margin-top:2.5rem}
+.footer-inner{max-width:1180px;margin:0 auto;padding:2.4rem 1rem 1.2rem;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c6d2e6}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#9fb0c9}
+.footer-bottom{border-top:1px solid #24344f;text-align:center;padding:1rem;font-size:.82rem;color:#8ea1bd}
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 18px rgba(47,111,237,.4);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-2px)}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#14213a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 24px rgba(20,33,58,.35);opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(14,26,45,.55);display:none;place-items:center;padding:1rem;z-index:100;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.4rem 1.3rem;box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+.modal-box h3{margin:0 0 .6rem}
+.modal-box p{color:var(--ink-2);font-size:.93rem;margin:0 0 1rem}
+.modal-close{
+  float:right;background:none;border:0;font-size:1.2rem;color:var(--ink-2);cursor:pointer;line-height:1;
+}
+.modal-close:hover{color:var(--brand-dark)}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding-top:2.4rem;padding-bottom:2.2rem}
+  .hero-figure{transform:none;max-width:620px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .about{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .primary-nav{
+    order:3;flex-basis:100%;width:100%;display:none;margin-left:0;
+    border-top:1px solid var(--line);padding-top:.5rem;
+  }
+  .primary-nav.open{display:block}
+  .primary-nav ul{flex-direction:column;gap:.15rem}
+  .primary-nav a{padding:.6rem .7rem}
+  .search{order:2;margin-left:auto;min-width:150px;flex:1}
+  .search-tip{box-shadow:0 8px 20px rgba(24,52,98,.14)}
+  .stats{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .section{padding:2rem 1rem}
+  .footer-inner{grid-template-columns:1fr;padding-top:1.8rem}
+  .hero-actions .btn{flex:1 1 140px;text-align:center}
+}
+@media (max-width:480px){
+  html{font-size:15px}
+  .logo{font-size:1.12rem}
+  .cta{padding:1.6rem 1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="返回模型网官网首页">
+      <span class="logo-mark" aria-hidden="true">模</span>模型网官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 导航</button>
+    <div class="search">
+      <input type="search" id="siteSearch" placeholder="搜索模型资讯、素材、教程" aria-label="站内搜索">
+      <div class="search-tip" id="searchTip" role="status"></div>
+    </div>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#news">模型资讯</a></li>
+        <li><a href="#catalog">素材中心</a></li>
+        <li><a href="#guide">教程指南</a></li>
+        <li><a href="#review">开箱评测</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <h1>模型网官网：手办模型的<b><em>素材库</em></b>与创作社区</h1>
+        <p>从素组、喷涂到场景改造，模型网官网把素材下载、开箱评测、制作教程与同好交流放在同一个入口。无论你是刚入坑的新手，还是常做旧化与地台的老玩家，都能在这里找到可落地的参考与工具。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#catalog">进入素材中心</a>
+          <a class="btn btn-ghost" href="#guide">查看制作教程</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=900&q=70" alt="模型网官网展示的机甲手办模型作品与制作工具" loading="lazy">
+        <figcaption>模型网官网作品墙：机甲手办模型与配套工具实拍。</figcaption>
+      </figure>
+    </div>
+    <div class="stats" aria-label="平台数据概览">
+      <div><strong>12800+</strong><span>模型素材条目</span></div>
+      <div><strong>460</strong><span>篇原创评测</span></div>
+      <div><strong>320+</strong><span>期制作教程</span></div>
+      <div><strong>9.4万</strong><span>注册模型玩家</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="section-head">
+      <div>
+        <h2>模型资讯与新品速递</h2>
+        <p>聚焦手办模型圈的新品发布、展会动态与限价信息，帮你在下单之前先看清材质、比例与可动结构。</p>
+      </div>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="kicker">新品</span>
+        <h3>1/100 比例机甲骨架机发布</h3>
+        <p>新套件采用一体成型内构，关节保持力明显提升，官方同步放出分色方案与贴纸位图，玩家可按需替换成金属蚀刻片。</p>
+        <span class="meta">2026-11-28</span>
+      </article>
+      <article class="card">
+        <span class="kicker">展会</span>
+        <h3>冬季模型展巡回日程公布</h3>
+        <p>四城巡回展将设置素组体验区、喷涂工作坊与旧化实操台，参展工作室现场提供打磨与补土演示，适合新手现场练手。</p>
+        <span class="meta">2026-11-20</span>
+      </article>
+      <article class="card">
+        <span class="kicker">价格</span>
+        <h3>热门手办模型补货与限价观察</h3>
+        <p>本季度多款热门手办模型进入补货周期，模型网官网整理官方定价与常见黄牛溢价区间，提醒玩家理性出手。</p>
+        <span class="meta">2026-11-12</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="catalog">
+    <div class="section-head">
+      <div>
+        <h2>素材中心：可下载的模型资源</h2>
+        <p>按类型筛选水贴、分色参考图、地台结构与说明图纸，点击按钮可保存或点赞收藏，方便下次回来继续用。</p>
+      </div>
+    </div>
+    <div class="filters" id="filters" role="tablist" aria-label="素材类型筛选">
+      <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+      <button class="chip" data-filter="water" role="tab" aria-selected="false">水贴与标识</button>
+      <button class="chip" data-filter="color" role="tab" aria-selected="false">分色参考</button>
+      <button class="chip" data-filter="base" role="tab" aria-selected="false">地台结构</button>
+      <button class="chip" data-filter="manual" role="tab" aria-selected="false">说明图纸</button>
+    </div>
+    <div class="grid grid-3" id="catalogGrid">
+      <article class="card media-card" data-cat="water">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="机甲手办模型专用的水贴标识排版参考图" loading="lazy">
+        <div class="media-body">
+          <span class="kicker">水贴与标识</span>
+          <h3>联邦军式样水贴排版包</h3>
+          <p>含编号、警示条与战队徽记三种版式，提供透明底与白底两套文件，适合 1/144 与 1/100 比例使用。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="86">♥ 86</button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card media-card" data-cat="color">
+        <img src="https://images.unsplash.com/photo-1596460107916-430662021049?auto=format&fit=crop&w=700&q=70" alt="手办模型喷涂分色参考卡展示的多种漆面颜色" loading="lazy">
+        <div class="media-body">
+          <span class="kicker">分色参考</span>
+          <h3>冷灰做主调的分色参考卡</h3>
+          <p>给出主色、阴影色与高光色的三阶搭配关系，标明喷涂顺序与遮盖顺序，降低一次性走色翻车概率。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="112">♥ 112</button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card media-card" data-cat="base">
+        <img src="https://images.unsplash.com/photo-1516110215627-16b41c6d0f0e?auto=format&fit=crop&w=700&q=70" alt="模型网官网地台结构素材中的岩石底座制作示意" loading="lazy">
+        <div class="media-body">
+          <span class="kicker">地台结构</span>
+          <h3>废墟感地台骨架图纸</h3>
+          <p>附板材切割尺寸与配重位置，适合摆放 18 厘米级手办模型，重心前移设计可减少倾倒风险。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="54">♥ 54</button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card media-card" data-cat="manual">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=700&q=70" alt="模型说明图纸素材中的组装步骤与零件编号" loading="lazy">
+        <div class="media-body">
+          <span class="kicker">说明图纸</span>
+          <h3>可动关节替换步骤图</h3>
+          <p>逐帧标注卡榫方向与受力点，配合放大圈提示易断位置，适合改造旧款模型的玩家参考。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="73">♥ 73</button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card media-card" data-cat="water">
+        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=70" alt="模型网官网水贴素材里的编号与警示标识" loading="lazy">
+        <div class="media-body">
+          <span class="kicker">水贴与标识</span>
+          <h3>编号与警示条组合贴</h3>
+          <p>小尺寸编号可自由拼贴，附赠划线对齐模板，避免贴歪导致的整体观感损失。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="41">♥ 41</button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card media-card" data-cat="color">
+        <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=700&q=70" alt="暖色调手办模型分色参考与漆面效果" loading="lazy">
+        <div class="media-body">
+          <span class="kicker">分色参考</span>
+          <h3>暖沙主调配色方案</h3>
+          <p>面向沙漠地台与旧化场景的暖色系方案，兼顾硝基漆与水性漆的实操差异，附笔涂替代说明。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="67">♥ 67</button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="section-head">
+      <div>
+        <h2>制作教程：从素组到成品</h2>
+        <p>模型网官网按工序拆解制作流程，每一步都给出"为什么这样做"和"做错了怎么救"，减少二次返工。</p>
+      </div>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <h3>第一步：素组与水口处理</h3>
+        <p>先做假组确认结合度，再统一处理水口。剪取时留出约一毫米余量，从粗到细逐级打磨，注意避免把棱角磨圆。若出现白化，可用补土填补后重新上色，能显著提升手办模型的完成度观感。</p>
+      </article>
+      <article class="card">
+        <h3>第二步：分件与遮盖顺序</h3>
+        <p>把需要分色的装甲单独拆下，按"浅色先喷、深色后喷、最后补细节"的次序推进。遮盖带边缘压实是非常关键的一步，边缘翘起会造成渗色，返工成本远高于事前多贴一条保护带。</p>
+      </article>
+      <article class="card">
+        <h3>第三步：旧化与渍洗控制</h3>
+        <p>渍洗液应稀释到能自由流动的程度，先做大面积再做局部堆积。沟槽处积色可以保留，但平整表面要及时用棉签吸走积液，否则干燥后会留下不自然的深色块，破坏整体层次。</p>
+      </article>
+      <article class="card">
+        <h3>第四步：地台与展示效果</h3>
+        <p>地台的作用是稳定重心和交代环境。建议先确定人物手办模型的站立点，再围绕支撑点布置碎石与坡度。表层喷涂消光保护后，整体质感会更统一，也更容易在灯下拍出层次。</p>
+      </article>
+    </div>
+    <figure class="hero-figure" style="margin-top:1.4rem;transform:none">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1100&q=70" alt="模型网官网教程现场：玩家在桌面上进行手办模型打磨与上色" loading="lazy">
+      <figcaption>模型网官网线下工作坊：打磨、遮盖与上色的实操现场。</figcaption>
+    </figure>
+  </section>
+
+  <section class="section" id="review">
+    <div class="section-head">
+      <div>
+        <h2>开箱评测与玩家点评</h2>
+        <p>模型网官网的评测关注可动性、组合手感、细节密度与配件诚意四项指标，同时收集团队真实的上手体会。</p>
+      </div>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <h3>组合手感扎实的中端套件</h3>
+        <p>卡榫公差控制良好，几乎无需大力挤压；缺点是部分内构颜色偏暗，需要自行补色。综合来看，中端价位的手办模型里属于值得重复入手的类型。</p>
+      </article>
+      <article class="card">
+        <h3>可动性表现超出预期</h3>
+        <p>肩关节与髋关节的双轴结构让大幅动作成为可能，站姿与半蹲都能自然落地。需要注意大腿根部轻微色差，建议整体统一喷涂后再组装。</p>
+      </article>
+      <article class="card">
+        <h3>配件丰富但需自行取舍</h3>
+        <p>武器与手型配件数量充足，但部分零件互斥，无法同时安装。玩家在摆拍前应先确定展示姿态，再决定保留哪些配件，避免反复拆装磨损卡榫。</p>
+      </article>
+    </div>
+    <div style="margin-top:1.6rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)">
+      <h3 style="margin-top:0">模型网官网近期大事记</h3>
+      <ul class="timeline">
+        <li><strong>2026 年 11 月 · 素材中心扩容</strong><span>新增水贴与说明图纸两大分类，支持按比例与题材组合筛选。</span></li>
+        <li><strong>2026 年 9 月 · 评测栏目改版</strong><span>引入四项评分维度，所有评测均附上手照片与踩坑记录。</span></li>
+        <li><strong>2026 年 6 月 · 教程频道上线</strong><span>按期更新新手入门与进阶旧化内容，累计超过三百期。</span></li>
+        <li><strong>2026 年 3 月 · 社区互动开放</strong><span>玩家可对素材点赞、收藏并在文末展开评论交流。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="about">
+      <div>
+        <h2>关于模型网官网</h2>
+        <p>模型网官网由一批长期做模型的玩家发起，围绕手办模型的选型、制作与展示提供实际可用的内容。我们不做夸张的营销文案，而是把材质、工具、步骤和失败案例都摊开讲清楚。</p>
+        <p>站内素材均由作者原创或经授权整理，标注适用比例与使用条件，方便新手直接上手。我们也在持续扩充模型教程的覆盖范围，从素组基础到场景改造逐步补齐，让每一次制作都能留下可复用的经验。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="shareBtn">分享本站</button>
+          <button class="btn btn-ghost" id="copyBtn">复制链接</button>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=70" alt="模型网官网团队围桌讨论手办模型制作方案" loading="lazy">
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <div>
+        <h2>常见问题</h2>
+        <p>新手最常问到的几个问题，答案都来自实际制作经验，点击标题可展开查看。</p>
+      </div>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <h3><button class="faq-btn" aria-expanded="false">模型网官网的素材可以商用吗？<span class="plus">+</span></button></h3>
+        <div class="faq-panel"><p>站内大部分素材面向个人制作与学习使用。若计划用于批量生产或商业展示，请先查看每条素材页的授权说明，并按提示联系作者确认，避免后续产生纠纷。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-btn" aria-expanded="false">新手应该先入手哪一类手办模型？<span class="plus">+</span></button></h3>
+        <div class="faq-panel"><p>建议从结构简单、分色规整、内构不外露的套件开始，把水口处理与遮盖贴稳练熟，再逐步尝试旧化与场景地台。一次只增加一个新工序，进步会更稳定。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-btn" aria-expanded="false">喷涂没有独立空间怎么办？<span class="plus">+</span></button></h3>
+        <div class="faq-panel"><p>可优先选择笔涂与喷罐组合的方式，配合简易排风与口罩防护。水性漆气味相对小，但干燥时间更长，工序安排上要预留等待时间，避免还没干就遮盖。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-btn" aria-expanded="false">如何判断评测是否可信？<span class="plus">+</span></button></h3>
+        <div class="faq-panel"><p>模型网官网的评测会同时列出优点与短板，并附上手记录。你可以重点关注组合公差、可动范围、配件互斥这三项，它们直接决定成品能否摆出想要的姿态。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-btn" aria-expanded="false">收藏、点赞的数据会保存吗？<span class="plus">+</span></button></h3>
+        <div class="faq-panel"><p>当前页面中的点赞与收藏为本地即时反馈，主要用于示意交互状态，刷新后会恢复初始值。正式会员体系上线后将支持跨设备同步。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="cta">
+      <h2>加入模型网官网，让每次制作都有迹可循</h2>
+      <p>订阅每周模型素材与教程摘要，第一时间获取新品评测与素材更新。也可以投稿分享你的手办模型作品与制作心得，被采用后将展示在评测栏目。</p>
+      <button class="btn btn-ghost" id="submitBtn">我要投稿</button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>模型网官网</h3>
+      <p>手办模型素材下载、开箱评测与制作教程社区。以真实经验帮助玩家少走弯路，把喜欢的模型做好、做扎实。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#news">模型资讯</a></li>
+        <li><a href="#catalog">素材中心</a></li>
+        <li><a href="#guide">教程指南</a></li>
+        <li><a href="#review">开箱评测</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>热门主题</h3>
+      <ul>
+        <li><a href="#catalog">水贴与标识素材</a></li>
+        <li><a href="#catalog">分色参考方案</a></li>
+        <li><a href="#guide">旧化技巧教程</a></li>
+        <li><a href="#faq">新手常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与支持</h3>
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#faq">帮助中心</a></li>
+        <li><button class="act" id="reportBtn">举报反馈</button></li>
+        <li><button class="act" id="authorBtn">作者信息</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 模型网官网 · 内容仅供学习交流 · 部分图片来自第三方图库</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <button class="btn btn-primary" id="modalOk">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"模型网官网",
+  "alternateName":"模型网官网素材与社区",
+  "url":"https://www.moxingwang.example/",
+  "description":"模型网官网是面向模型友的手办模型交流平台，提供模型资讯、素材下载、开箱评测与模型教程。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"模型网官网",
+    "url":"https://www.moxingwang.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.moxingwang.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* 移动端导航折叠 */
+  var navToggle = $('#navToggle'), nav = $('#primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  $$('#primaryNav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      $$('#primaryNav a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = $('#toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 站内搜索：真实前端过滤 */
+  var search = $('#siteSearch'), tip = $('#searchTip');
+  var keywordMap = [
+    {keys:['水贴','标识','贴纸'],target:'#catalog',name:'水贴与标识素材'},
+    {keys:['分色','喷涂','配色','漆'],target:'#catalog',name:'分色参考方案'},
+    {keys:['地台','底座','场景'],target:'#catalog',name:'地台结构图纸'},
+    {keys:['图纸','说明','步骤'],target:'#catalog',name:'说明图纸素材'},
+    {keys:['教程','新手','入门','旧化'],target:'#guide',name:'制作教程'},
+    {keys:['评测','开箱','点评','可动'],target:'#review',name:'开箱评测'},
+    {keys:['资讯','新品','展会','价格'],target:'#news',name:'模型资讯'},
+    {keys:['问题','帮助','收藏','点赞'],target:'#faq',name:'常见问题'}
+  ];
+  function doSearch(){
+    var q = search.value.trim();
+    if(!q){
+      tip.classList.remove('show');
+      tip.textContent = '';
+      return;
+    }
+    var hits = keywordMap.filter(function(k){
+      return k.keys.some(function(w){ return w.indexOf(q) > -1 || q.indexOf(w) > -1; });
+    });
+    tip.innerHTML = hits.length
+      ? '匹配到：' + hits.map(function(h){ return '<a href="'+h.target+'">'+h.name+'</a>'; }).join(' · ')
+      : '未找到与"' + q.replace(/</g,'&lt;') + '"相关的内容，试试"水贴""教程""评测"。';
+    tip.classList.add('show');
+  }
+  search.addEventListener('input', doSearch);
+  search.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      var q = search.value.trim();
+      var hit = keywordMap.filter(function(k){
+        return k.keys.some(function(w){ return w.indexOf(q) > -1 || q.indexOf(w) > -1; });
+      })[0];
+      if(hit){ location.hash = hit.target; tip.classList.remove('show'); }
+      else { showToast('未找到匹配内容，请尝试其他关键词'); }
+    }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search')){ tip.classList.remove('show'); }
+  });
+
+  /* 素材类型筛选 */
+  var chips = $$('#filters .chip'), cards = $$('#catalogGrid .media-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f = chip.dataset.filter;
+      var shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.dataset.cat === f);
+        card.classList.toggle('hidden', !ok);
+        if(ok) shown++;
+      });
+      showToast('已筛选 ' + shown + ' 条模型素材');
+    });
+  });
+
+  /* 点赞 */
+  $$('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.count, 10);
+      btn.dataset.count = liked ? base + 1 : base;
+      btn.textContent = '♥ ' + btn.dataset.count;
+      if(liked){ showToast('感谢点赞，已记录你的喜好'); }
+    });
+  });
+
+  /* 收藏 */
+  $$('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  $$('.faq-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.parentNode.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  $('#copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); },
+        function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+
+  /* 分享提示 */
+  $('#shareBtn').addEventListener('click', function(){
+    showToast('分享给同好：模型网官网 moxingwang.example');
+  });
+
+  /* 弹窗通用 */
+  var modal = $('#modal'), modalTitle = $('#modalTitle'), modalBody = $('#modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = body;
+    modal.classList.add('show');
+    $('#modalOk').focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  $('#modalClose').addEventListener('click', closeModal);
+  $('#modalOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ closeModal(); } });
+
+  $('#submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '欢迎分享你的手办模型作品与制作心得。请将作品照片、制作步骤与所用工具说明发送至社区邮箱，我们会在三个工作日内回复，被采用的投稿将展示在模型网官网评测栏目。');
+  });
+  $('#reportBtn').addEventListener('click', function(){
+    openModal('举报反馈', '如发现素材侵权、描述失实或内容异常，请说明具体条目与问题类型提交反馈。核实后我们会尽快处理，感谢你帮助模型网官网维护内容质量。');
+  });
+  $('#authorBtn').addEventListener('click', function(){
+    openModal('作者信息', '模型网官网内容团队由多位长期制作手办模型的玩家组成，负责素材整理、教程撰写与评测实地验证，日常使用主色喷涂、笔涂与旧化工艺，欢迎交流制作经验。');
+  });
+})();
+</script>
+</body>
+</html>
